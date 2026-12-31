@@ -2,7 +2,7 @@
 window.ALMANAC_PROGRAM = {
  "published": "Dec 31, 2026",
  "sha256": [
-  "d8a8487eb5b3ac5aed18b9d3488a2866b69128a966d4629ea5d6230352109c1d",
-  "d30bc304aa9f1df1851d1b3870b26a1d80deb9d9fb4581b2082eefa2f1bae92a"
+  "a7b9e645149e387d34a807dead5ef43cdf7d221748ad560de20344b341eaeecd",
+  "d8a8487eb5b3ac5aed18b9d3488a2866b69128a966d4629ea5d6230352109c1d"
  ]
 };
