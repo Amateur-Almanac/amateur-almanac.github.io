@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src 'self' https://accounts.google.com/gsi/style; connect-src 'self' https://www.googleapis.com https://accounts.google.com/gsi/; frame-src 'self' https://accounts.google.com/gsi/; img-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Amateur Almanac">
+<title>Amateur Almanac</title>
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<main id="home">
+<section id="card">
+<h1>Amateur Almanac</h1>
+<p id="who" role="status">Not signed in.</p>
+<button id="signin" class="main" disabled>Sign in with Google</button>
+<button id="open" class="main" hidden>Open Amateur Almanac</button>
+<p id="say" role="status"></p>
+<details id="more">
+<summary>More</summary>
+<h2>New program file</h2>
+<p>Puts the program into your Google Drive, or a newer version of it. Only the file this page knows is taken.</p>
+<label id="filelabel" class="button">Choose the file…<input id="file" type="file" disabled></label>
+<h2>This device</h2>
+<p>Takes the program's copy off this device. Everything in Google Drive stays.</p>
+<button id="forget">Remove the program</button>
+</details>
+</section>
+<footer id="foot"></footer>
+</main>
+<iframe id="stage" title="Amateur Almanac" allow="clipboard-read; clipboard-write" hidden></iframe>
+<script src="program.js"></script>
+<script src="config.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
